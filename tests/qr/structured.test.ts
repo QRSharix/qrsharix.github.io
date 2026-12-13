@@ -156,7 +156,7 @@ describe("parseStructuredQR Main Dispatcher", () => {
   });
 
   test("categorizes URL QR", () => {
-    const res = parseStructuredQR("https://github.com/s-celles/QRShare");
+    const res = parseStructuredQR("https://github.com/QRSharix/qrsharix.github.io");
     expect(res.kind).toBe("url");
   });
 

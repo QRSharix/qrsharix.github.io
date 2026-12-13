@@ -3,7 +3,7 @@
 - Status: v1, reconstructed from the code and tests of QRShare 0.5.0 (2026-10-02)
 - Notation: [EARS](https://alistairmavin.com/ears/) (Easy Approach to Requirements Syntax)
 - Prioritisation: MoSCoW — **M**ust / **S**hould / **C**ould / **W**on't (this time)
-- **Since**: the release that introduced the behaviour (see the [changelog](https://github.com/s-celles/QRShare/blob/main/CHANGELOG.md)); *Unreleased* = on `main`, not yet released; — = not implemented
+- **Since**: the release that introduced the behaviour (see the [changelog](https://github.com/QRSharix/qrsharix.github.io/blob/main/CHANGELOG.md)); *Unreleased* = on `main`, not yet released; — = not implemented
 - Traceability: code and tests cite requirements by ID (`REQ-AREA-NNN`); a test checks that every cited ID is defined here
 
 EARS templates used:
@@ -50,7 +50,7 @@ ordinary QR codes (text, URLs, Wi-Fi, contacts).
 | REQ-PLT-014 | M | 0.1.0 | When a commit reaches the `main` branch, the system shall be type-checked, tested, built and deployed to GitHub Pages. |
 | REQ-PLT-015 | M | 0.1.4 | The system shall show its version and build (git short commit) next to its name in the header. |
 | REQ-PLT-016 | M | 0.5.0 | The system shall be distributed under the BSD-3-Clause license, bundled third-party components keeping their own licences (libcimbar: MPL-2.0; zbar.wasm: LGPL-2.1-or-later), all listed with their licence texts in the `THIRD-PARTY-NOTICES` file of the build. |
-| REQ-PLT-017 | S | Unreleased | The system shall declare in its web app manifest a stable `id` equal to the deployed start URL path (`/QRShare/`), its scope, language and text direction, orientation `any`, categories, separate maskable 192 px and 512 px icons with the artwork inside the safe zone, wide and narrow labelled screenshots, and shortcuts to the scanner, the QR creator and the QR sender and receiver. |
+| REQ-PLT-017 | S | Unreleased | The system shall declare in its web app manifest a stable `id` equal to the deployed start URL path (`/`), its scope, language and text direction, orientation `any`, categories, separate maskable 192 px and 512 px icons with the artwork inside the safe zone, wide and narrow labelled screenshots, and shortcuts to the scanner, the QR creator and the QR sender and receiver. |
 | REQ-PLT-018 | S | Unreleased | The system shall open each launch of the installed app (shortcut, shared content, start) in a new window (`launch_handler` `navigate-new`), so that a transfer running in another window is never replaced. |
 
 ## 3. User interface (UI)
@@ -576,7 +576,7 @@ viewer of an `<object>` as a frame).
 | REQ-PLAN-005 | W | — | Where WebRTC is used, the system shall add application-level end-to-end encryption based on the device identities. |
 | REQ-PLAN-006 | W | — | The system shall broadcast a transfer to several receivers in one room. |
 
-See the [roadmap](https://github.com/s-celles/QRShare/blob/main/ROADMAP.md) for the ideas behind these entries.
+See the [roadmap](https://github.com/QRSharix/qrsharix.github.io/blob/main/ROADMAP.md) for the ideas behind these entries.
 
 ## 20. Known deviations
 

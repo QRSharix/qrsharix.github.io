@@ -1,7 +1,7 @@
 # @scelles/collab
 
 Serverless real-time collaboration for web apps, extracted from
-[QRShare](https://github.com/s-celles/QRShare):
+[QRShare](https://github.com/QRSharix/qrsharix.github.io):
 
 - **Document sync**: any [Yjs](https://yjs.dev) document over a peer-to-peer
   room (a [trystero](https://github.com/dmotz/trystero) room or anything with
@@ -23,7 +23,7 @@ The package is published as a git dependency built from QRShare's
 `src/collab/core`:
 
 ```sh
-npm install "github:s-celles/QRShare#collab-dist-v0.1.0"
+npm install "github:QRSharix/qrsharix.github.io#collab-dist-v0.1.0"
 ```
 
 ## Use

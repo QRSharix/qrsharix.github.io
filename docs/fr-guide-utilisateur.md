@@ -12,7 +12,7 @@ QRShare est une application web qui permet de :
 6. **Envoyer un texte court ou un petit fichier** sous forme de son, du haut-parleur au microphone (Audio — Expérimental, sans internet ni caméra)
 
 L'application fonctionne directement dans votre navigateur, sans rien installer. Elle est accessible à l'adresse :
-**https://s-celles.github.io/QRShare/**
+**https://qrsharix.github.io/**
 
 ```mermaid
 flowchart TD
@@ -149,7 +149,7 @@ Si plusieurs fichiers sont sélectionnés, QRShare les regroupe automatiquement 
 Une application peut ouvrir directement le sélecteur d'envoi avec une URL de la forme :
 
 ```text
-https://s-celles.github.io/QRShare/#/send?data=Bonjour&policy=prefer-airgap
+https://qrsharix.github.io/#/send?data=Bonjour&policy=prefer-airgap
 ```
 
 `data` (ou son alias `text`) contient le texte encodé pour une URL. `policy` accepte `airgap`, `prefer-airgap` ou `any`. En l'absence d'une politique valide, QRShare privilégie le mode hors réseau.
@@ -160,7 +160,7 @@ L'adresse peut aussi transporter un **fichier texte** au lieu d'un message, avec
 - `enc=deflate-b64u` : `data` est compressé en DEFLATE brut (`CompressionStream("deflate-raw")`) puis encodé en base64url sans remplissage, ce qui raccourcit l'adresse. Sans `name` ni `type`, le texte décompressé est envoyé comme message.
 
 ```text
-https://s-celles.github.io/QRShare/#/send?policy=prefer-airgap&enc=deflate-b64u&name=note.md&type=text%2Fmarkdown&data=U1bwyy9J5eLySM3JyddRKM8vyklR5AIA
+https://qrsharix.github.io/#/send?policy=prefer-airgap&enc=deflate-b64u&name=note.md&type=text%2Fmarkdown&data=U1bwyy9J5eLySM3JyddRKM8vyklR5AIA
 ```
 
 Un fichier reçu par l'adresse ouvre le sélecteur de transfert comme tout fichier transmis (*Fichier : note.md*), sans QR code statique, et rien n'est envoyé avant le choix d'un mode ; `policy` et `mode` fonctionnent comme pour la [transmission entre applications](#échanger-des-fichiers-avec-dautres-applications-web). Un fichier est limité à **1 Mio** (1 048 576 octets) une fois décompressé, et la limite est vérifiée pendant la décompression. Un contenu endommagé, tronqué, trop volumineux ou qui n'est pas en UTF-8 est refusé avec un message qui en donne la raison, et rien ne peut être envoyé. Les applications peuvent vérifier que QRShare prend en charge ces paramètres : son manifeste liste `send-file-fragment` dans `qrshare_handoff.features` ; les versions plus anciennes envoient le contenu comme texte.

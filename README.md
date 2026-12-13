@@ -4,7 +4,7 @@
 
 Air-gapped peer-to-peer file transfer via animated QR codes with fountain codes.
 
-**Open the app: https://s-celles.github.io/QRShare/** — it runs entirely in your
+**Open the app: https://qrsharix.github.io/** — it runs entirely in your
 browser, installs as a Progressive Web App and works offline.
 
 ## Highlights
@@ -20,14 +20,14 @@ browser, installs as a Progressive Web App and works offline.
 
 The documentation opens **in the app** (book icon in the header):
 
-- [User Guide](https://s-celles.github.io/QRShare/#/docs?page=user-guide&lang=en) · [Guide utilisateur](https://s-celles.github.io/QRShare/#/docs?page=user-guide&lang=fr)
-- [How QRShare Works](https://s-celles.github.io/QRShare/#/docs?page=how-it-works) — features and transfer modes
-- [Connectivity and TURN](https://s-celles.github.io/QRShare/#/docs?page=connectivity)
-- [Collaborative Editing](https://s-celles.github.io/QRShare/#/docs?page=collaboration)
-- [Apps Built on QRShare](https://s-celles.github.io/QRShare/#/docs?page=apps) — who uses QRShare, and how to build on it
-- [Architecture](https://s-celles.github.io/QRShare/#/docs?page=architecture) — building blocks and technology stack
-- [Development](https://s-celles.github.io/QRShare/#/docs?page=development) — build, test and release
-- [Requirements](https://s-celles.github.io/QRShare/#/docs?page=requirements) — EARS specification
+- [User Guide](https://qrsharix.github.io/#/docs?page=user-guide&lang=en) · [Guide utilisateur](https://qrsharix.github.io/#/docs?page=user-guide&lang=fr)
+- [How QRShare Works](https://qrsharix.github.io/#/docs?page=how-it-works) — features and transfer modes
+- [Connectivity and TURN](https://qrsharix.github.io/#/docs?page=connectivity)
+- [Collaborative Editing](https://qrsharix.github.io/#/docs?page=collaboration)
+- [Apps Built on QRShare](https://qrsharix.github.io/#/docs?page=apps) — who uses QRShare, and how to build on it
+- [Architecture](https://qrsharix.github.io/#/docs?page=architecture) — building blocks and technology stack
+- [Development](https://qrsharix.github.io/#/docs?page=development) — build, test and release
+- [Requirements](https://qrsharix.github.io/#/docs?page=requirements) — EARS specification
 
 Its Markdown sources are in the [`docs/`](docs/) folder.
 
@@ -36,7 +36,7 @@ Its Markdown sources are in the [`docs/`](docs/) folder.
 [Progressive Web Office](https://github.com/s-celles/progressive-web-office) (office
 suite) and [CAScad](https://github.com/s-celles/CAScad) (computer algebra notebook)
 use QRShare to move their files between devices, even without a network. Any web
-app can do the same: see [Apps Built on QRShare](https://s-celles.github.io/QRShare/#/docs?page=apps).
+app can do the same: see [Apps Built on QRShare](https://qrsharix.github.io/#/docs?page=apps).
 
 ## Quick Start
 
@@ -46,7 +46,7 @@ bun test
 bun run build
 ```
 
-See [Development](https://s-celles.github.io/QRShare/#/docs?page=development) for all commands and the release process.
+See [Development](https://qrsharix.github.io/#/docs?page=development) for all commands and the release process.
 
 ## Author
 

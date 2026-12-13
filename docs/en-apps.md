@@ -83,7 +83,7 @@ A text file through the address, with a fallback to plain text for older
 versions of QRShare:
 
 ```js
-const QRSHARE = "https://s-celles.github.io/QRShare/";
+const QRSHARE = "https://qrsharix.github.io/";
 const MAX_BYTES = 1_048_576;
 
 async function supportsFileFragment() {
@@ -149,4 +149,4 @@ The messages, limits and security rules are described in the
 [user guide](en-user-guide.md#exchanging-files-with-other-web-apps) and specified
 by the REQ-HANDOFF requirements in the [requirements](requirements.md). To list
 your application on this page, open a pull request on the
-[QRShare repository](https://github.com/s-celles/QRShare).
+[QRShare repository](https://github.com/QRSharix/qrsharix.github.io).

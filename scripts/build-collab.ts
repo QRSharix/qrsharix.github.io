@@ -2,7 +2,7 @@
  * Build the shared collaboration core (`src/collab/core`) as a standalone
  * package in `dist-collab/`: ES modules + type declarations + package.json,
  * ready to be published on the `collab-dist` branch and consumed as a git
- * dependency (e.g. `github:s-celles/QRShare#collab-dist-v0.1.0`).
+ * dependency (e.g. `github:QRSharix/qrsharix.github.io#collab-dist-v0.1.0`).
  */
 import { $ } from "bun";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";

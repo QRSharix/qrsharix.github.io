@@ -12,7 +12,7 @@ QRShare is a web application that lets you:
 6. **Send a short text or small file** as sound, from speaker to microphone (Audio — Experimental, no internet or camera required)
 
 The application runs directly in your browser with nothing to install. It is available at:
-**https://s-celles.github.io/QRShare/**
+**https://qrsharix.github.io/**
 
 ```mermaid
 flowchart TD
@@ -145,7 +145,7 @@ When several files are selected, QRShare automatically bundles them into a trans
 An application can open the send chooser directly with a URL such as:
 
 ```text
-https://s-celles.github.io/QRShare/#/send?data=Hello&policy=prefer-airgap
+https://qrsharix.github.io/#/send?data=Hello&policy=prefer-airgap
 ```
 
 `data` (or its alias `text`) contains URL-encoded text. `policy` accepts `airgap`, `prefer-airgap`, or `any`. If the policy is absent or invalid, QRShare defaults to preferring air-gapped transfer.
@@ -156,7 +156,7 @@ The address can also carry a **text file** instead of a message, with three opti
 - `enc=deflate-b64u`: `data` is compressed with raw DEFLATE (`CompressionStream("deflate-raw")`) and encoded in base64url without padding, which keeps the address short. Without `name` and `type`, the decompressed text is sent as a message.
 
 ```text
-https://s-celles.github.io/QRShare/#/send?policy=prefer-airgap&enc=deflate-b64u&name=note.md&type=text%2Fmarkdown&data=U1bwyy9J5eLySM3JyddRKM8vyklR5AIA
+https://qrsharix.github.io/#/send?policy=prefer-airgap&enc=deflate-b64u&name=note.md&type=text%2Fmarkdown&data=U1bwyy9J5eLySM3JyddRKM8vyklR5AIA
 ```
 
 A file from the address opens the transfer chooser like any handed-over file (*File: note.md*), without the static QR code, and nothing is sent before a mode is chosen; `policy` and `mode` work as for the [handoff](#exchanging-files-with-other-web-apps). A file is limited to **1 MiB** (1,048,576 bytes) once decompressed, and the limit is checked while decompressing. A damaged, truncated, oversized or non-UTF-8 payload is refused with a message that explains why, and nothing can be sent. Applications can check that QRShare supports these parameters: its manifest lists `send-file-fragment` in `qrshare_handoff.features`; older versions send the content as text.

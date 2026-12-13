@@ -20,7 +20,7 @@ QRShare is designed as a **client-only** application with no server-side process
 If you discover a security vulnerability, please report it responsibly:
 
 1. **GitHub Security Advisories** (preferred):
-   Navigate to the [Security Advisories](https://github.com/s-celles/QRShare/security/advisories) page and create a new draft advisory.
+   Navigate to the [Security Advisories](https://github.com/QRSharix/qrsharix.github.io/security/advisories) page and create a new draft advisory.
 
 2. **Email**:
    Contact the maintainer directly via the email listed on their [GitHub profile](https://github.com/s-celles).

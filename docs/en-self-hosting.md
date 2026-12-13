@@ -10,7 +10,7 @@ require, and how to keep it isolated from the host application.
 ## Download
 
 Every release `vX.Y.Z` on the
-[releases page](https://github.com/s-celles/QRShare/releases) has three assets:
+[releases page](https://github.com/QRSharix/qrsharix.github.io/releases) has three assets:
 
 | Asset | Content |
 |-------|---------|

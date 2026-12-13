@@ -1,7 +1,7 @@
 # Publish the shared collaboration core (src/collab/core) as a git dependency.
 # Pushing a tag `collab-vX.Y.Z` builds the package and commits it to the
 # `collab-dist` branch, tagged `collab-dist-vX.Y.Z`, so apps can depend on
-# "github:s-celles/QRShare#collab-dist-vX.Y.Z".
+# "github:QRSharix/qrsharix.github.io#collab-dist-vX.Y.Z".
 name: Collab package
 
 on:

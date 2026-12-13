@@ -97,11 +97,11 @@ describe("manifest.webmanifest", () => {
 
   test("keeps the install identity of the deployed app", () => {
     // Without "id", browsers used the resolved start_url
-    // (https://s-celles.github.io/QRShare/). "id" resolves against the
+    // (https://qrsharix.github.io/). "id" resolves against the
     // origin of start_url, not against the manifest URL, so it must be the
-    // absolute path "/QRShare/", not "./".
-    expect(manifest.id).toBe("/QRShare/");
-    const startUrl = new URL(manifest.start_url, "https://s-celles.github.io/QRShare/manifest.webmanifest");
+    // absolute path "/", the root it is served at.
+    expect(manifest.id).toBe("/");
+    const startUrl = new URL(manifest.start_url, "https://qrsharix.github.io/manifest.webmanifest");
     expect(new URL(manifest.id, startUrl.origin).href).toBe(startUrl.href);
   });
 

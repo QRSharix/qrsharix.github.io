@@ -1,7 +1,7 @@
 # QRShare Documentation
 
 This documentation is also readable inside the app: open
-[QRShare](https://s-celles.github.io/QRShare/#/docs) and click the book icon in the
+[QRShare](https://qrsharix.github.io/#/docs) and click the book icon in the
 header.
 
 ## Using QRShare

@@ -37,11 +37,11 @@ bun run package
 `manifest.webmanifest` (copied to `dist/` by `scripts/build.ts`) describes the
 installed app. Besides the name, colours, icons and share target, it declares:
 
-- `id: "/QRShare/"` — the install identity. Browsers resolve `id` against the
-  *origin* of `start_url`, not against the manifest URL, so `"./"` would give
-  `https://s-celles.github.io/` and make installed copies look like a different
-  app. `/QRShare/` equals the start URL that browsers used as the identity before
-  `id` existed, so existing installs are kept.
+- `id: "/"` — the install identity. Browsers resolve `id` against the
+  *origin* of `start_url`, not against the manifest URL. The app is served at
+  the root of `https://qrsharix.github.io/`, so its identity is `/`, the start
+  URL path. (Until 2026-12 it was `/QRShare/` at `https://s-celles.github.io/`;
+  installs from that origin are a different app and must be reinstalled.)
 - `scope`, `lang`, `dir`, `orientation: "any"`, `categories` and
   `display_override` (`standalone`, then `minimal-ui`).
 - `launch_handler` with `client_mode: ["navigate-new"]`: a shortcut, a share or a
